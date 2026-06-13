@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Temperatura</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <h1>Conversor de Temperatura</h1>
+
+  <div class="container">
+    <section class="panel">
+      <h2>Temperatura inicial</h2>
+      <div class="field">
+        <label for="temperatura">Valor</label>
+        <input type="text" id="temperatura" placeholder="Ejemplo: 45">
+      </div>
+      <div class="field">
+        <label for="unidad">Unidad inicial</label>
+        <select id="unidad">
+          <option value="celsius">Celsius</option>
+          <option value="kelvin">Kelvin</option>
+          <option value="fahrenheit">Fahrenheit</option>
+        </select>
+      </div>
+      <button id="btnConvertir">Convertir</button>
+    </section>
+
+    <section class="panel">
+      <h2>Resultados</h2>
+      <div id="resultado"></div>
+    </section>
+  </div>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>
